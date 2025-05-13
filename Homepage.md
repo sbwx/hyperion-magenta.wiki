@@ -1,3 +1,3 @@
-# Project Hyperion-Magenta Wiki
+# Project Overview
 
 **Project Hyperion-Magenta** is an autonomous environmental data logging RC car with real-time data streaming to a web dashboard and live heatmap visualisation.
