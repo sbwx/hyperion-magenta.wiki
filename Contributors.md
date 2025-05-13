@@ -1,5 +1,3 @@
-# Contributors
-
 ## Shane Baptist
 
 Insert role description here
