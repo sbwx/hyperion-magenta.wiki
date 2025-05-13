@@ -4,7 +4,7 @@
 - [Contributors](Contributors)
 - [System Overview](System-Overview)
 - [Project Overview](Project-Overview)
-  - [Sensor Integration](Project-Overview/Sensor-Integration)
+- [Sensor Integration](Sensor-Integration)
 - [Wireless Network Communication](Wireless-Network-Communication)
 - [IoT Protocols](IoT-Protocols)
 - [Web Dashboard](Web-Dashboard)
