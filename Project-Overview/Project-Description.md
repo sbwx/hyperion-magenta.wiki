@@ -2,7 +2,7 @@ Hyperion-Magenta is an autonomous environmental data-logging platform built on a
 
 The collected data is wirelessly transmitted to a base node which forwards the information to a web dashboard for real-time monitoring. The dashboard displays key metrics such as peak and average values for each sensor stream.
 
-A heatmap is generated and displayed on a remote visualiser (M5 Core2) using the same wirelessly transmitted data, providing an overview of environmental conditions, helping users identify environmental patterns or anomalies.
+A heatmap is generated and displayed on a remote visualiser (M5 Core2) using the same wirelessly transmitted data, providing an overview of environmental conditions.
 
 ## Deliverables
 - one
