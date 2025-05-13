@@ -1,6 +1,6 @@
 ### Project Hyperion-Magenta Wiki
 
-- [Project Hyperion-Magenta Wiki](Home)
+- [Home](Project Hyperion-Magenta Wiki)
 - [Contributors](Contributors)
 - [System Overview](System-Overview)
 - [Hardware](Hardware)
