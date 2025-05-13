@@ -4,16 +4,18 @@
 
 Use this wiki to explore system design, setup instructions, development architecture, and deployment details.
 
-## Contributors
+# Contributors
 
-**Shane Baptist**
+## Shane Baptist
+
 Insert role description here
 
 Student ID: 47484164
 
 Contact:  s4748416@uq.edu.au
 
-**Connor Weekes**
+
+## Connor Weekes
 
 Insert role description here
 
