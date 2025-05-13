@@ -2,7 +2,8 @@
 
 - [Home](Home)
 - [Contributors](Contributors)
-- [Project Overview](Project-Overview)
+- [Project Description](Project-Description)
+- [System Overview](System-Overview)
 - [Sensor Integration](Sensor-Integration)
 - [Wireless Network Communication](Wireless-Network-Communication)
 - [IoT Protocols](IoT-Protocols)
