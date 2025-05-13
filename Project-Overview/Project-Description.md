@@ -4,13 +4,6 @@ The collected data is wirelessly transmitted to a base node which forwards the i
 
 A heatmap is generated and displayed on a remote visualiser (M5 Core2) using the same wirelessly transmitted data, providing an overview of environmental conditions.
 
-## Deliverables
-- one
-- two
-- three
-- four
-- five
-
 ## KPIs
 - one
 - two
