@@ -1,6 +1,6 @@
 # Project Hyperion-Magenta Wiki
 
-This wiki documents the design, implementation, and management of project Hyperion-Magenta - an autonomous RC car platform for environmental data logging and real-time visualization.
+This wiki documents the design, implementation, and management of Project Hyperion-Magenta - an autonomous RC car platform for environmental data logging and real-time visualization.
 
 **Quick Links:**
 - [Home](Home)
