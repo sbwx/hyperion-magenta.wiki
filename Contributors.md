@@ -1,6 +1,6 @@
 ## Shane Baptist
 
-Insert role description here
+Shane will be responsible for gameplay logic, sounds and localisation.
 
 Student ID: 47484164
 
@@ -9,8 +9,8 @@ Contact:  s4748416@uq.edu.au
 
 ## Connor Weekes
 
-Insert role description here
+Connor will be responsible for the visualisations on the RGB Matrix as well as the M5. In addition to this, Connor will handle the web dashboards, gameplay logic and localisation.
 
-Student ID: <font color="red">TBA</font>
+Student ID: 48082594
 
-Contact:  <font color="red">TBA</font>
+Contact:  connor.weekes@student.uq.edu.au
