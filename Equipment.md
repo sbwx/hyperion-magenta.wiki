@@ -1,3 +1,4 @@
+For Hyperion-Magenta, we will be utilising the following equipment:
 * 1x Thingy:52
 * 1x M5 Core2
 * 1x M5 Stack Speaker
