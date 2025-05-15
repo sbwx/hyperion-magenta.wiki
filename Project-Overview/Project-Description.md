@@ -1,13 +1,8 @@
-Hyperion-Magenta is a demonstration of sensor fusion and localisation through a fun and interactive gameplay experience. It utilises BLE RSSI ranging as well as sensor fusion with an accelerometer and ultrasonic sensors to ensure a high level of accuracy in localising the player within a 3mx4m grid.
+Hyperion-Magenta is a demonstration of sensor fusion and localisation through a fun and interactive gameplay experience. It utilises BLE RSSI ranging as well as sensor fusion with an accelerometer and ultrasonic sensors to ensure a high level of accuracy in localising the player within a 3m x 4m grid.
 
-The game will consist of gameplay elements from the popular series 'Guitar Heros' and 'Piano Tiles'.
+The game will consist of gameplay elements from the popular series 'Guitar Hero' and 'Piano Tiles', while incorporating physical movement and gestures in order to successfully hit notes. The game will encourage gamers to get more fit through physical exercise while doing what they love most.
 
-
-an autonomous environmental data-logging platform built on an RC car. It features a mobile sensing node (Nordic Thingy:52) that navigates through an environment while collecting real-time environmental and motion data — including RSSI to nearby iBeacons, temperature, humidity, and acceleration.
-
-The collected data is wirelessly transmitted to a base node which forwards the information to a web dashboard for real-time monitoring. The dashboard displays key metrics such as peak and average values for each sensor stream.
-
-A heatmap is generated and displayed on a remote visualiser (M5 Core2) using the same wirelessly transmitted data, providing an overview of environmental conditions.
+A RGB Matrix will be used to visualise the game (i.e. the tiles and the player's area), in addition to this, an M5 will display the players current statistics. A web dashboard will also be used to show visualisations of the data displayed on the M5, as well as other information pertinent to the operation of the localisation system (RSSI values and acceleration).
 
 ## Key Performance Indicators (KPIs)
 1. **Accurate Localisation** - The mobile node should be localised within ±1m accuracy utilising a Kalman filter in order to ensure a smooth gameplay experience. 
