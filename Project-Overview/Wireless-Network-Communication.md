@@ -1,6 +1,9 @@
 ## Network Topology
 The system is based on a star topology, where peripheral nodes (mobile and ultrasonic nodes) transmit and/or receive data wirelessly to/from a base node through BLE in iBeacon packet format. All communication is wireless and connectionless, utilising periodic advertisement updates and passive scanning.
 
+## Communication Protocol
+All nodes utilise BLE iBeacon advertisements to transmit data. The iBeacon payload format includes the iBeacon prefix, UUID, Major and Minor fields and TX power. All data to be transmitted between nodes will be encoded within the major and minor fields of the iBeacon packet.
+
 ## Mobile Node
 The mobile node will receive incoming iBeacon data from specified iBeacons utilising MAC address based filtering. The mobile node will advertise the RSSI data from the 3 iBeacons to the base node in iBeacon packet format to be trilaterated for localisation. The mobile node will also advertise the accelerometer readings at set intervals for another method of localisation. All these readings will be encoded within the major and minor fields of the outgoing iBeacon packets.
 
@@ -12,6 +15,3 @@ The base node will passively scan for BLE advertisements from the other nodes, u
 
 ## Statistics Node
 The statistics node will passively scan for BLE advertisements, filter by MAC address, and extract data from the base node advertisement. The statistics node will then display the player's score, combo level, position along the x-axis and temperature on the LVGL display.
-
-## Communication Protocol
-All nodes utilise BLE iBeacon advertisements to transmit data. The iBeacon payload format includes the iBeacon prefix, UUID, Major and Minor fields and TX power.
