@@ -10,5 +10,8 @@ Three ultrasonic sensors will be placed, with the player in the centre of the gr
 ## Accelerometer Integration
 The on-board accelerometer on the Thingy:52 will be used as another source of localisation. The acceleration of the mobile node (Thingy:52) will be double integrated with respect to time to estimate the player's position on the x-axis. The integration will be approximated by taking the acceleration at set intervals, and multiplying the difference in acceleration between the start and end by the interval in seconds twice.
 
-## Localisation
-The localisation will utilise the RSSI readings from 2 nodes either side of the player, as well as the ultrasonic sensors and the accelerometer. These readings will be fused together through a Kalman filter. 
+## RSSI Ranging
+The mobile node will utilise the incoming RSSI readings from 3 iBeacons positioned at the same points as the ultrasonic nodes. These RSSI readings to the mobile node will be relayed to the base node, where the base node will estimate the distances between the mobile and the iBeacons, and utilise trilateration in order to estimate the player's position along the x-axis.
+
+## Sensor Fusion
+The base node will interpret the incoming ultrasonic, accelerometer and RSSI readings, and produce a higher accuracy estimation of the player's position through the fusion of all 3 localisation techniques using a Kalman filter.
