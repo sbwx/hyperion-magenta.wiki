@@ -15,3 +15,6 @@ The base node will passively scan for BLE advertisements from the other nodes, u
 
 ## Statistics Node
 The statistics node will passively scan for BLE advertisements, filter by MAC address, and extract data from the base node advertisement. The statistics node will then display the player's score, combo level, position along the x-axis and temperature on the LVGL display.
+
+## Message Protocol Diagram
+ADD HERE
