@@ -4,6 +4,15 @@ The game will consist of gameplay elements from the popular series 'Guitar Hero'
 
 A RGB Matrix will be used to visualise the game (i.e. the tiles and the player's area), in addition to this, an M5 will display the players current statistics. A web dashboard will also be used to show visualisations of the data displayed on the M5, as well as other information pertinent to the operation of the localisation system (RSSI values and acceleration).
 
+## Deliverables
+The main deliverables of Hyperion-Magenta are:
+* An RGB Matrix driver used to render the game
+* An accurate localisation system (within ±1m) using RSSI, ultrasonic and accelerometer readings
+* A sound system using an I2S speaker
+* An M5 Core2 based viewer for current game status
+* A web dashboard for visualising data
+* A working game
+
 ## Key Performance Indicators (KPIs)
 1. **Accurate Localisation** - The mobile node should be localised within ±1m accuracy utilising a Kalman filter in order to ensure a smooth gameplay experience. 
 2. **Player Movement Response Time** - The game should respond quickly to a user moving (>1Hz). This ensures that the game remains playable even at higher speeds.
