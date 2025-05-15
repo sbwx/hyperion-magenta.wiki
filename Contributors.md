@@ -1,6 +1,6 @@
 ## Shane Baptist
 
-Shane will be responsible for gameplay logic, sounds and localisation.
+Shane will be responsible for inter-node wireless communication through BLE, gameplay logic, sounds and localisation.
 
 Student ID: 47484164
 
