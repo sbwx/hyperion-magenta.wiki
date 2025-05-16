@@ -1,6 +1,6 @@
 # Project Hyperion-Magenta Wiki
 
-This wiki documents the design, implementation, and management of Project Hyperion-Magenta - an autonomous RC car platform for environmental data logging and real-time visualization.
+This wiki documents the design, implementation, and management of Project Hyperion-Magenta - a demonstration of sensor fusion and localisation through a fun and interactive gameplay experience utilising BLE RSSI ranging, sensor fusing with an accelerometer and ultrasonic sensors to ensure a high level of accuracy in localising a player within a 3m x 4m grid.
 
 **Quick Links:**
 - [Home](Home)
