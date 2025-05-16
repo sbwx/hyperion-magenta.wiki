@@ -1,5 +1,5 @@
 ## Hardware Architecture
-![image](https://github.com/user-attachments/assets/b76c74a6-dd6e-4a44-b1dc-28066728e2bb)
+![image](https://github.com/user-attachments/assets/8e14ef6e-a4cc-4939-9bbb-8245c4290e23)
 
 ## Software Implementation
 ### Base Node Flowchart:
