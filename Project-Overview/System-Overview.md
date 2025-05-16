@@ -1,5 +1,5 @@
 ## Hardware Architecture
-Insert system block diagram
+![image](https://github.com/user-attachments/assets/b76c74a6-dd6e-4a44-b1dc-28066728e2bb)
 
 ## Software Implementation
 Base Node Flowchart:
