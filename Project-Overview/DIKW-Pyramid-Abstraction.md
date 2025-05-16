@@ -15,7 +15,7 @@
 - Current game score, combo level
 
 ## Knowledge
-- Optimal/challenging tile placements based on player movements
+- Optimal/challenging tile placements based on player positioning
 - Identifying consistent/reliable iBeacon placements
 - Identifying fatigue from player movements
 
