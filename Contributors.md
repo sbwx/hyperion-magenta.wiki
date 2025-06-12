@@ -2,7 +2,7 @@
 
 Shane was responsible for inter-node wireless communication through BLE in the form of iBeacon packets transmitted to and from a base node, developing the speaker node to receive data and react to various game events such as successful and failed note hits, as well as localisation using BLE RSSI ranging.
 
-Contact:  s4748416@uq.edu.au
+Contact:  shane.baptist@outlook.com
 
 
 ## Connor Weekes
